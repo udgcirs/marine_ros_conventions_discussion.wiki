@@ -8,13 +8,13 @@
 | ADV                  | ? ||||
 | Surface time         | comms, mission, ? ||||
 | Environment          | mission, ?||||
-| Modem                |comms, ? ||||
 | Hydrophone channel   | ? ||||
 | RF                   |comms, surface ||||
 | Iridium SBD          |comms, surface ||||
 | Iridium Rudics       |comms, surface ||||
 | Satellite comms      |comms, surface ||||
 | Wifi                 |comms, surface ||||
+| Modem                |comms ||||
 | Acomms               |comms, underwater, acoustic ||||
 | System health        | health ||||
 | Power sys (vehicle hotel) | health ||||
