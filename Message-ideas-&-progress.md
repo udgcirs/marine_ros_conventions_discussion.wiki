@@ -4,11 +4,11 @@
 
 |Message               | Tags | Discussion | Final Drafts | Completed |
 |----------------------|------|------------|--------------|-----------|
-| DO                   | ? ||||
-| ADV                  | ? ||||
-| Surface time         | comms, mission, ? ||||
-| Environment          | mission, ?||||
-| Hydrophone channel   | ? ||||
+| DO                   | ? | [#3](../../issues/3) |||
+| ADV                  | ? | [#3](../../issues/3) |||
+| Surface time         | comms, mission, ? | [#3](../../issues/3) |||
+| Environment          | mission, ?| [#3](../../issues/3) |||
+| Hydrophone channel   | ? | [#3](../../issues/3) |||
 | RF                   |comms, surface ||||
 | Iridium SBD          |comms, surface ||||
 | Iridium Rudics       |comms, surface ||||
@@ -52,12 +52,12 @@
 | Feedback from actuators | sensor, actuator ||||
 | Arm control/feedback | sensor, actuator ||||
 | Pan & tilt           | sensor, actuator ||||
-| Sonars (multiple msgs) | sensor, acoustic ||||
+| Sonars (multiple msgs) | sensor, acoustic | [#2](../../issues/2) |||
 | DVL current          | sensor, acoustic ||||
 | DVL velocity         | sensor, acoustic, navigation ||||
-| Multibeam            | sensor, acoustic ||||
+| Multibeam            | sensor, acoustic | [#2](../../issues/2) |||
 | ADCP, Water currents | sensor, acoustic ||||
-| Ping range           | sensor, acoustic ||||
+| Ping range           | sensor, acoustic | [#2](../../issues/2) |||
 | Sound Vel            | sensor ||||
 | Cameras              | sensor ||||
 | Optical backscatter  | sensor ||||
