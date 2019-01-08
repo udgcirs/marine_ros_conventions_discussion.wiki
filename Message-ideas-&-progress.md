@@ -1,74 +1,81 @@
-### List from Marine ROS Workshop, WHOI, 2018
+##### List from Marine ROS Workshop, WHOI, 2018
 
-(copied from whiteboard photos, not further processed yet)
+(copied from whiteboard photos, tagged and re-sorted)
 
-|Message name         | Discussion | Final Drafts | Completed |
-|---------------------|------------|--------------|-----------|
-|Variable Buoyancy    ||||
-|Hydraulic system ops ||||
-|Acomms               ||||
-|RF                   ||||
-|Iridium SBD          ||||
-|Iridium Rudics       ||||
-|Satellite comms      ||||
-|Wifi                 ||||
-|Landmark msg         ||||
-|Obstacle (points, lines, areas, 3D) ||||
-| Events (Auto detected & manual) ||||
-| Warning/Error/Alert  ||||
-| Timeouts             ||||
-| Environment          ||||
-| Operator control     ||||
-| Time since last contact ||||
-| Surface time         ||||
-| Estimated mission state ||||
-| DP (ship dynamic positioning sys) ||||
-| Mission Operator Log ||||
-| Nav State            ||||
-| Missions (multiple msgs) ||||
-| CTD                  ||||
-| DVL current          ||||
-| DVL velocity         ||||
-| Sonars (multiple msgs) ||||
-| IMU                  ||||
-| INS                  ||||
-| AHRS                 ||||
-| Depth                ||||
-| Sound Vel            ||||
-| DO                   ||||
-| USBL                 ||||
-| LBL                  ||||
-| GPS, PPS             ||||
-| Multibeam            ||||
-| Chlorophyl (Flurometer)||||
-| Cameras              ||||
-| Modem                ||||
-| Ground Faults        ||||
-| Ingress              ||||
-| Leak                 ||||
-| Power sys (vehicle hotel) ||||
-| Thrusters            ||||
-| Region of interest   ||||
-| Backseat/frontseat interface ||||
-| Fins/Rudders         ||||
-| Optical backscatter  ||||
-| Nutrients            ||||
-| pH                   ||||
-| pCO2                 ||||
-| EH (redox potential) ||||
-| Spectral Irradiance  ||||
-| Zooplankton          ||||
-| Dropweight status    ||||
-| Magnetometers        ||||
-| Feedback from actuators ||||
-| Buoyancy control/status ||||
-| System health        ||||
-| Arm control/feedback ||||
-| Pan & tilt           ||||
-| Electric field potential ||||
-| ADV                  ||||
-| ADCP, Water currents ||||
-| Turbidity            ||||
-| PAR                  ||||
-| Hydrophone channel   ||||
-| Ping range           ||||
+|Message               | Tags | Discussion | Final Drafts | Completed |
+|----------------------|------|------------|--------------|-----------|
+| DO                   | ? ||||
+| ADV                  | ? ||||
+| Surface time         | comms, mission, ? ||||
+| Environment          | mission, ?||||
+| Modem                |comms, ? ||||
+| Hydrophone channel   | ? ||||
+| RF                   |comms, surface ||||
+| Iridium SBD          |comms, surface ||||
+| Iridium Rudics       |comms, surface ||||
+| Satellite comms      |comms, surface ||||
+| Wifi                 |comms, surface ||||
+| Acomms               |comms, underwater, acoustic ||||
+| System health        | health ||||
+| Power sys (vehicle hotel) | health ||||
+| Dropweight status    | health ||||
+| Ground Faults        | sensor, health ||||
+| Ingress              | sensor, health ||||
+| Leak                 | sensor, health ||||
+| Warning/Error/Alert  | health, mission ||||
+| Backseat/frontseat interface | health, mission ||||
+| Missions (multiple msgs) | mission ||||
+| Events (Auto detected & manual) | mission ||||
+| Timeouts             | mission ||||
+| Operator control     | mission ||||
+| Mission Operator Log | mission ||||
+| Time since last contact | comms, mission ||||
+| Estimated mission state | mission ||||
+| Landmark msg         | navigation, mission ||||
+| Region of interest   | navigation, mission ||||
+| Obstacle (points, lines, areas, 3D) | navigation, mission ||||
+| DP (ship dynamic positioning sys) | navigation ||||
+| Nav State            | navigation ||||
+| IMU                  | navigation, sensor ||||
+| INS                  | navigation, sensor ||||
+| AHRS                 | navigation, sensor ||||
+| Depth                | navigation, sensor ||||
+| CTD                  | navigation, sensor ||||
+| GPS, PPS             | navigation, sensor, surface ||||
+| USBL                 | navigation, sensor, acoustic ||||
+| LBL                  | navigation, sensor, acoustic ||||
+| Buoyancy control/status | actuator, health ||||
+| Variable Buoyancy    | actuator ||||
+| Hydraulic system ops | actuator ||||
+| Thrusters            | actuator ||||
+| Fins/Rudders         | actuator ||||
+| Feedback from actuators | sensor, actuator ||||
+| Arm control/feedback | sensor, actuator ||||
+| Pan & tilt           | sensor, actuator ||||
+| Sonars (multiple msgs) | sensor, acoustic ||||
+| DVL current          | sensor, acoustic ||||
+| DVL velocity         | sensor, acoustic, navigation ||||
+| Multibeam            | sensor, acoustic ||||
+| ADCP, Water currents | sensor, acoustic ||||
+| Ping range           | sensor, acoustic ||||
+| Sound Vel            | sensor ||||
+| Cameras              | sensor ||||
+| Optical backscatter  | sensor ||||
+| Chlorophyl (Flurometer)| sensor ||||
+| Nutrients            | sensor ||||
+| pH                   | sensor ||||
+| pCO2                 | sensor ||||
+| EH (redox potential) | sensor ||||
+| Spectral Irradiance  | sensor ||||
+| Zooplankton          | sensor ||||
+| Turbidity            | sensor ||||
+| PAR (quantum sensor) | sensor ||||
+| Magnetometers        | sensor ||||
+| Electric field potential | sensor ||||
+
+
+##### Additional suggestions:
+|Message               | Tags | Discussion | Final Drafts | Completed |
+|----------------------|------|------------|--------------|-----------|
+| Hydrophone           | sensor, acoustic ||||
+| Scheduling (devices that need to be time synchronized but don't have an electrical trigger line) | health ||||
