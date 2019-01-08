@@ -39,8 +39,8 @@
 | IMU                  | navigation, sensor ||||
 | INS                  | navigation, sensor ||||
 | AHRS                 | navigation, sensor ||||
-| Depth                | navigation, sensor ||||
-| CTD                  | navigation, sensor ||||
+| Depth                | navigation, sensor |[#6](../../issues/6)|||
+| CTD                  | navigation, sensor |[#6](../../issues/6)|||
 | GPS, PPS             | navigation, sensor, surface ||||
 | USBL                 | navigation, sensor, acoustic ||||
 | LBL                  | navigation, sensor, acoustic ||||
@@ -53,10 +53,10 @@
 | Arm control/feedback | sensor, actuator ||||
 | Pan & tilt           | sensor, actuator ||||
 | Sonars (multiple msgs) | sensor, acoustic | [#2](../../issues/2) |||
-| DVL current          | sensor, acoustic ||||
-| DVL velocity         | sensor, acoustic, navigation ||||
+| DVL current          | sensor, acoustic |[#5](../../issues/5)|||
+| DVL velocity         | sensor, acoustic, navigation |[#5](../../issues/5)|||
 | Multibeam            | sensor, acoustic | [#2](../../issues/2) |||
-| ADCP, Water currents | sensor, acoustic ||||
+| ADCP, Water currents | sensor, acoustic |[#5](../../issues/5)|||
 | Ping range           | sensor, acoustic | [#2](../../issues/2) |||
 | Sound Vel            | sensor ||||
 | Cameras              | sensor ||||
