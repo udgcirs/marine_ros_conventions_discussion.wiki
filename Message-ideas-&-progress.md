@@ -4,11 +4,6 @@
 
 |Message               | Tags | Discussion | Final Drafts | Completed |
 |----------------------|------|------------|--------------|-----------|
-| DO                   | ? | [#3](../../issues/3) |||
-| ADV                  | ? | [#3](../../issues/3) |||
-| Surface time         | comms, mission, ? | [#3](../../issues/3) |||
-| Environment          | mission, ?| [#3](../../issues/3) |||
-| Hydrophone channel   | ? | [#3](../../issues/3) |||
 | RF                   |comms, surface ||||
 | Iridium SBD          |comms, surface ||||
 | Iridium Rudics       |comms, surface ||||
@@ -24,6 +19,7 @@
 | Leak                 | sensor, health ||||
 | Warning/Error/Alert  | health, mission ||||
 | Backseat/frontseat interface | health, mission ||||
+| Expected time to surface | mission ||||
 | Missions (multiple msgs) | mission ||||
 | Events (Auto detected & manual) | mission ||||
 | Timeouts             | mission ||||
@@ -42,6 +38,7 @@
 | Depth                | navigation, sensor |[#6](../../issues/6)|||
 | CTD                  | navigation, sensor |[#6](../../issues/6)|||
 | GPS, PPS             | navigation, sensor, surface ||||
+| GPS time             | navigation, surface||||
 | USBL                 | navigation, sensor, acoustic ||||
 | LBL                  | navigation, sensor, acoustic ||||
 | Buoyancy control/status | actuator, health ||||
@@ -58,6 +55,9 @@
 | Multibeam            | sensor, acoustic | [#2](../../issues/2) |||
 | ADCP, Water currents | sensor, acoustic |[#5](../../issues/5)|||
 | Ping range           | sensor, acoustic | [#2](../../issues/2) |||
+| Dissolved Oxygen     | sensor ||||
+| Acoustic Doppler Velocimeter | sensor ||||
+| Sound Velocity Profile | sensor ||||
 | Sound Vel            | sensor ||||
 | Cameras              | sensor ||||
 | Optical backscatter  | sensor ||||
@@ -72,6 +72,7 @@
 | PAR (quantum sensor) | sensor ||||
 | Magnetometers        | sensor ||||
 | Electric field potential | sensor ||||
+| Hydrophone channel (on multichannel acquisition board) | sensor ||||
 
 
 ##### Additional suggestions:
